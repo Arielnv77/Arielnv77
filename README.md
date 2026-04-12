@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0000ff&height=120&section=header&text=Ariel%20Núñez%20Valencia&fontSize=36&fontColor=ffffff&fontAlignY=40&desc=AI%20Engineer%20·%20UAX%20Madrid%20·%20Building%20AI%20systems%20that%20ship&descSize=13&descAlignY=65" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0000ff&height=130&section=header&text=Ariel%20Núñez%20Valencia&fontSize=36&fontColor=ffffff&fontAlignY=40&desc=AI%20Engineer%20·%20UAX%20Madrid%20·%20Building%20AI%20systems%20that%20ship&descSize=13&descAlignY=65" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ariel-nunez-valencia)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a.nunez.valenzia@gmail.com)
