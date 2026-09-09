@@ -16,7 +16,7 @@
 ariel = {
     "role":      "AI Engineer Student",
     "degree":    "B.Sc. Artificial Intelligence & Computing · UAX (2027)",
-    "location":  "Madrid, Spain 🇪🇸 → Europe 🌍",
+    "location":  "Madrid, Spain  → Europe ",
     "focus":     ["LLMs", "ML Deployment", "AI Automation"],
     "building":  "End-to-end AI systems that go from raw data to shipped product",
     "target":    ["Germany", "Luxembourg", "Sweden"],
@@ -28,7 +28,7 @@ I don't just train models. I build systems that **make decisions**,
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 | Project | Description | Stack |
 |---------|-------------|-------|
@@ -41,7 +41,7 @@ I don't just train models. I build systems that **make decisions**,
 
 ---
 
-### 🛠 Tech Stack
+###  Tech Stack
 
 <div align="center">
 
@@ -61,16 +61,16 @@ I don't just train models. I build systems that **make decisions**,
 
 ---
 
-### 📍 Right now
+###  Right now
 
-- 🔨 Expanding **RevenueOS** with agentic LLM capabilities
-- 📚 3rd year AI & Computing at UAX Madrid
-- 🌍 Building toward an AI Engineering career in Europe
-- 👀 Open to **AI Engineering internships** in Germany · Luxembourg · Sweden
+- Expanding **RevenueOS** with agentic LLM capabilities
+- 3rd year AI & Computing at UAX Madrid
+- Building toward an AI Engineering career in Europe
+- Open to **AI Engineering internships** in Germany · Luxembourg · Sweden
 
 ---
 
-### 💬 Let's connect
+###  Let's connect
 
 If you're building something with AI, working on automation,
 or hiring for AI Engineering roles in Europe — reach out.
